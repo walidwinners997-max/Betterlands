@@ -1,0 +1,27 @@
+name: Build Betterlands Universal
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+      - name: Package Universal Mod JAR
+        run: |
+          mkdir -p build/libs
+          cd src/main/resources
+          zip -r ../../../build/libs/Betterlands-Universal-v1.0.jar .
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Betterlands-Universal-v1.0
+          path: build/libs/Betterlands-Universal-v1.0.jar
