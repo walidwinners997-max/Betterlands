@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:mul",
+  "argument1": 14.0,
+  "argument2": {
+    "type": "minecraft:abs",
+    "argument": {
+      "type": "minecraft:noise",
+      "noise": "minecraft:continentalness",
+      "xz_scale": 1.35,
+      "y_scale": 0.0
+    }
+  }
+}
