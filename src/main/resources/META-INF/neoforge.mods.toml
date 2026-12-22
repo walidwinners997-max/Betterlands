@@ -1,0 +1,12 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="betterlands"
+version="1.0.0"
+displayName="Betterlands"
+authors="LembanSs"
+description='''
+Breathtaking realistic landscapes across the entire world: emerald alpine valleys, carved ridges, boulder rivers, sweeping dunes, and cozy mountain villages.
+'''
