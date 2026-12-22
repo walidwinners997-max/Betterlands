@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:mul",
+  "argument1": 28.0,
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": 1.0,
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": -1.0,
+      "argument2": {
+        "type": "minecraft:abs",
+        "argument": {
+          "type": "minecraft:noise",
+          "noise": "minecraft:ridge",
+          "xz_scale": 1.15,
+          "y_scale": 0.0
+        }
+      }
+    }
+  }
+}
