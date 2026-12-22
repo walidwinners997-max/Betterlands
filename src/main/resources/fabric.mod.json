@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "betterlands",
+  "version": "1.0.0",
+  "name": "Betterlands",
+  "description": "Breathtaking realistic landscapes across the entire world: emerald alpine valleys, carved ridges, boulder rivers, sweeping dunes, and cozy mountain villages.",
+  "authors": [
+    "LembanSs"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "depends": {
+    "fabric-resource-loader-v0": "*"
+  }
+}
