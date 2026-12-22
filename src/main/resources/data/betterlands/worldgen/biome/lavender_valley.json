@@ -1,0 +1,53 @@
+{
+  "temperature": 0.65,
+  "downfall": 0.6,
+  "has_precipitation": true,
+  "effects": {
+    "sky_color": 9676287,
+    "fog_color": 14405631,
+    "water_color": 4566514,
+    "water_fog_color": 329011,
+    "grass_color": 7711906,
+    "foliage_color": 10582465
+  },
+  "spawners": {
+    "creature": [
+      { "type": "minecraft:sheep", "weight": 10, "minCount": 3, "maxCount": 4 },
+      { "type": "minecraft:bee", "weight": 12, "minCount": 2, "maxCount": 4 }
+    ],
+    "monster": [
+      { "type": "minecraft:zombie", "weight": 95, "minCount": 4, "maxCount": 4 },
+      { "type": "minecraft:skeleton", "weight": 100, "minCount": 4, "maxCount": 4 }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground"
+    ]
+  },
+  "features": [
+    [],
+    [ "minecraft:lake_lava_underground" ],
+    [ "minecraft:amethyst_geode" ],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_dirt",
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_gold",
+      "minecraft:ore_diamond"
+    ],
+    [],
+    [ "minecraft:spring_water" ],
+    [
+      "betterlands:lavender_patch",
+      "minecraft:patch_grass_plain",
+      "minecraft:cherry_bees_005"
+    ],
+    [ "minecraft:freeze_top_layer" ]
+  ]
+}
